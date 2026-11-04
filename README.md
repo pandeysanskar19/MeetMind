@@ -47,3 +47,7 @@ Currently in the engineering foundations and project setup phase.
 - Gmail integration
 - Meeting analytics
 - Personalized meeting catch-ups
+
+## Development Approach
+
+MeetMind is being developed using a modular and maintainable architecture.
