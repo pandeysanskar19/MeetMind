@@ -30,3 +30,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Generated Python package metadata
+*.egg-info/
+
+# Local database backups
+*.dump
