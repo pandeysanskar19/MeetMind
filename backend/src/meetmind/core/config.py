@@ -38,5 +38,8 @@ class Settings(BaseSettings):
     DB_USER: str = "postgres"
     DB_PASSWORD: SecretStr = SecretStr("")
 
+    JWT_SECRET_KEY: SecretStr  | None = None
+    JWT_ALGORITHM: Literal["HS256"] = "HS256"
+    ACCESS_TOKEN_EXPIRE_MINUTES: int = 15
 
 settings = Settings()

@@ -32,3 +32,8 @@ def create_user(
     except Exception:
         db.rollback()
         raise
+
+def get_user_by_id(db: Session, user_id: int) -> User | None:
+    statement = select(User).where(User.id == user_id)
+
+    return db.scalar(statement)
